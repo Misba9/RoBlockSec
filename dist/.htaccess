@@ -1,0 +1,53 @@
+# Hostinger (Apache / LiteSpeed) configuration for Roblocksec SPA
+
+ErrorDocument 404 /index.html
+
+# Ensure proper MIME types
+AddType text/markdown .md
+AddType text/plain .txt
+AddType application/xml .xml
+
+<IfModule mod_headers.c>
+  # Advertise llms.txt via RFC 8288 Link header
+  Header always set Link "<https://roblocksec.com/llms.txt>; rel=\"llms\""
+
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+    Header set Vary "Accept"
+  </FilesMatch>
+
+  <FilesMatch "^(llms|robots)\.txt$">
+    Header set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # 1. Serve Markdown when an agent requests Accept: text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /md/home.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(about|services|blog|team|careers|contact|privacy|terms|refund-policy|case-studies|products|services/(red-teaming|blue-teaming|grc-services|irdf-cyber-crime|product-development|training)(/[a-z0-9-]+)?)/?$ /llms.txt [L]
+
+  # 2. Serve existing static files and directories directly
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # 3. Rewrite valid SPA routes to index.html (HTTP 200)
+  RewriteRule ^$ /index.html [L]
+  RewriteRule ^(about|services|blog|team|careers|contact|privacy|terms|refund-policy|case-studies|products)/?$ /index.html [L]
+  RewriteRule ^services/(red-teaming|blue-teaming|grc-services|irdf-cyber-crime|product-development|training)/?$ /index.html [L]
+  RewriteRule ^services/red-teaming/(web-application-security|mobile-application-security|network-security|iot-security|ai-ml-security|blockchain-audit)/?$ /index.html [L]
+  RewriteRule ^services/blue-teaming/(24-7-security-monitoring|threat-intelligence|edr-xdr-management|incident-response-retainer)/?$ /index.html [L]
+  RewriteRule ^services/irdf-cyber-crime/(digital-forensics|incident-response|cyber-crime-investigation|malware-analysis)/?$ /index.html [L]
+  RewriteRule ^services/grc-services/(governance|risk-management|compliance)/?$ /index.html [L]
+
+  # 4. Return a real HTTP 404 for all unknown URLs (renders ErrorDocument /index.html)
+  RewriteRule ^ - [R=404,L]
+</IfModule>
