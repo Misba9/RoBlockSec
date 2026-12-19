@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://roblocksec.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://roblocksec.com/about</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services</loc><priority>0.9</priority></url>
+  <url><loc>https://roblocksec.com/products</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/case-studies</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/blog</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/team</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/careers</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/contact</loc><priority>0.9</priority></url>
+  <url><loc>https://roblocksec.com/privacy</loc><priority>0.4</priority></url>
+  <url><loc>https://roblocksec.com/terms</loc><priority>0.4</priority></url>
+  <url><loc>https://roblocksec.com/refund-policy</loc><priority>0.4</priority></url>
+
+  <!-- Main Services -->
+  <url><loc>https://roblocksec.com/services/red-teaming</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services/blue-teaming</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services/grc-services</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services/irdf-cyber-crime</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services/product-development</loc><priority>0.8</priority></url>
+  <url><loc>https://roblocksec.com/services/training</loc><priority>0.8</priority></url>
+
+  <!-- Red Teaming Sub-Services -->
+  <url><loc>https://roblocksec.com/services/red-teaming/web-application-security</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/red-teaming/mobile-application-security</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/red-teaming/network-security</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/red-teaming/iot-security</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/red-teaming/ai-ml-security</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/red-teaming/blockchain-audit</loc><priority>0.7</priority></url>
+
+  <!-- Blue Teaming Sub-Services -->
+  <url><loc>https://roblocksec.com/services/blue-teaming/24-7-security-monitoring</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/blue-teaming/threat-intelligence</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/blue-teaming/edr-xdr-management</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/blue-teaming/incident-response-retainer</loc><priority>0.7</priority></url>
+
+  <!-- IRDF & Cyber Crime Sub-Services -->
+  <url><loc>https://roblocksec.com/services/irdf-cyber-crime/digital-forensics</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/irdf-cyber-crime/incident-response</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/irdf-cyber-crime/cyber-crime-investigation</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/irdf-cyber-crime/malware-analysis</loc><priority>0.7</priority></url>
+
+  <!-- GRC Sub-Services -->
+  <url><loc>https://roblocksec.com/services/grc-services/governance</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/grc-services/risk-management</loc><priority>0.7</priority></url>
+  <url><loc>https://roblocksec.com/services/grc-services/compliance</loc><priority>0.7</priority></url>
+</urlset>

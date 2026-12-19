@@ -5,6 +5,9 @@ import { HelmetProvider } from 'react-helmet-async';
 import App from './App.tsx';
 import './index.css';
 import { ThemeProvider } from './context/ThemeProvider.tsx';
+import { registerWebMcpTools } from './utils/webmcp.ts';
+
+registerWebMcpTools();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

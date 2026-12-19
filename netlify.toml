@@ -17,3 +17,13 @@
   command = "vite"
   port = 3000
   publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Link = "<https://roblocksec.com/llms.txt>; rel=\"llms\""
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

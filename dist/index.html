@@ -12,8 +12,8 @@
     <meta property="og:title" content="Roblocksec | Advanced Cybersecurity Solutions" />
     <meta property="og:description" content="Roblocksec specializes in cutting-edge cybersecurity services to protect your digital assets." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://roblocksec.dualite.dev" />
-    <meta property="og:image" content="https://i.ibb.co/67X3xfS/roblocksec-og-image.png" />
+    <meta property="og:url" content="https://roblocksec.com" />
+    <meta property="og:image" content="https://roblocksec.com/RoBlockSec-01.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Roblocksec logo on a futuristic cyber background" />
@@ -21,34 +21,134 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Roblocksec | Advanced Cybersecurity Solutions" />
     <meta name="twitter:description" content="Defend. Detect. Secure. Advanced Cybersecurity for the Modern World." />
-    <meta name="twitter:image" content="https://i.ibb.co/67X3xfS/roblocksec-og-image.png" />
+    <meta name="twitter:image" content="https://roblocksec.com/RoBlockSec-01.png" />
 
-    <link rel="canonical" href="https://roblocksec.dualite.dev" />
+    <link rel="canonical" href="https://roblocksec.com/" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="shortcut icon" href="/favicon.ico" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Roblocksec",
-        "url": "https://roblocksec.com",
-        "logo": "https://roblocksec.com/favicon.png",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+1-555-CYBER-SEC",
-          "contactType": "customer service"
-        },
-        "sameAs": [
-          "https://twitter.com/roblocksec",
-          "https://linkedin.com/company/roblocksec"
+        "@graph": [
+          {
+            "@type": ["Organization", "ProfessionalService"],
+            "@id": "https://roblocksec.com/#organization",
+            "name": "Roblocksec",
+            "url": "https://roblocksec.com",
+            "logo": "https://roblocksec.com/favicon.png",
+            "email": "info@roblocksec.com",
+            "telephone": "+91-93470-12418",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "103, Image Hospitals Ln, Pratap Nagar, Ameerpet, Nagarjuna Nagar colony, Yella Reddy Guda",
+              "addressLocality": "Hyderabad",
+              "addressRegion": "Telangana",
+              "postalCode": "500073",
+              "addressCountry": "IN"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91-93470-12418",
+              "email": "info@roblocksec.com",
+              "contactType": "customer service",
+              "areaServed": "IN",
+              "availableLanguage": ["English"]
+            },
+            "sameAs": [
+              "https://www.linkedin.com/company/roblocksec/",
+              "https://youtube.com/@roshankappala?si=wVdfYSdYwdLIsLi6",
+              "https://www.instagram.com/roblocksec?igsh=bzRibnd1cTZnam5j"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://roblocksec.com/#website",
+            "url": "https://roblocksec.com/",
+            "name": "Roblocksec",
+            "publisher": { "@id": "https://roblocksec.com/#organization" }
+          },
+          {
+            "@type": "Service",
+            "name": "Red Teaming (VAPT)",
+            "provider": { "@id": "https://roblocksec.com/#organization" },
+            "serviceType": "Vulnerability Assessment and Penetration Testing",
+            "url": "https://roblocksec.com/services/red-teaming",
+            "description": "Web, mobile, network, IoT, AI/ML, and blockchain security assessments simulating real-world attacks."
+          },
+          {
+            "@type": "Service",
+            "name": "Blue Teaming & 24/7 SOC",
+            "provider": { "@id": "https://roblocksec.com/#organization" },
+            "serviceType": "Managed Security Operations and Incident Response",
+            "url": "https://roblocksec.com/services/blue-teaming",
+            "description": "24/7 proactive defense, threat hunting, EDR/XDR management, and incident response retainers."
+          },
+          {
+            "@type": "Service",
+            "name": "GRC Services",
+            "provider": { "@id": "https://roblocksec.com/#organization" },
+            "serviceType": "Governance, Risk, and Compliance Consulting",
+            "url": "https://roblocksec.com/services/grc-services",
+            "description": "Aligning security posture with business objectives through governance, risk management, and regulatory compliance."
+          },
+          {
+            "@type": "Service",
+            "name": "IRDF & Cyber Crime Investigation",
+            "provider": { "@id": "https://roblocksec.com/#organization" },
+            "serviceType": "Digital Forensics and Incident Response",
+            "url": "https://roblocksec.com/services/irdf-cyber-crime",
+            "description": "Forensic-grade artifact recovery, rapid incident containment, chain-of-custody evidence preservation, and malware analysis."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What cybersecurity services does Roblocksec provide?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Roblocksec provides Red Teaming (VAPT), 24/7 Blue Teaming and SOC monitoring, GRC consulting, Incident Response and Digital Forensics (IRDF), cybersecurity product development, and hands-on security training."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is Roblocksec located and how can we contact you?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Roblocksec is headquartered in Hyderabad, Telangana (103, Image Hospitals Ln, Ameerpet, Hyderabad 500073) with a regional hub in Puducherry. You can reach us at info@roblocksec.com or +91 93470 12418."
+                }
+              }
+            ]
+          }
         ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-2_LJh1tT.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CcYiKUIJ.css">
+    <script type="module" crossorigin src="/assets/index-CP8ubabQ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSqoXSf1.css">
   </head>
   <body class="bg-brand-dark text-gray-300 font-sans antialiased">
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>Roblocksec — Advanced Cybersecurity Solutions</h1>
+        <p>
+          Leading cybersecurity firm headquartered in Hyderabad, India, specializing in Red Teaming (VAPT), 24/7 Blue Teaming &amp; SOC, GRC, Incident Response &amp; Digital Forensics (IRDF), Cybersecurity Product Development, and Training.
+        </p>
+        <nav aria-label="Primary links">
+          <ul>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/case-studies">Case Studies</a></li>
+            <li><a href="/blog">Insights</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/refund-policy">Refund Policy</a></li>
+          </ul>
+        </nav>
+      </main>
+    </div>
   </body>
 </html>

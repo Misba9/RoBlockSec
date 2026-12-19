@@ -4,6 +4,13 @@ services:
     env: static
     buildCommand: npm install && npm run build
     staticPublishPath: dist
+    headers:
+      - path: /*
+        name: Link
+        value: <https://roblocksec.com/llms.txt>; rel="llms"
+      - path: /llms.txt
+        name: Content-Type
+        value: text/plain; charset=utf-8
     routes:
       - type: rewrite
         source: /*

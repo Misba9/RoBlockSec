@@ -1,0 +1,37 @@
+# RoBlockSec
+
+> RoBlockSec is a cybersecurity services, digital forensics, and security product engineering firm headquartered in Hyderabad, India. We deliver Red Teaming (VAPT), 24/7 Blue Teaming & SOC monitoring, GRC consulting, Incident Response & Digital Forensics (IRDF), cybersecurity training, and AI-driven security products.
+
+## Key Pages
+
+- [Home](https://roblocksec.com/): Overview of RoBlockSec's cybersecurity solutions, capabilities, and metrics.
+- [About Us](https://roblocksec.com/about): Company mission, core values, and leadership story.
+- [Services](https://roblocksec.com/services): Complete catalog of offensive, defensive, forensic, and compliance services.
+- [Products](https://roblocksec.com/products): Security products and platforms built by RoBlockSec.
+- [Case Studies](https://roblocksec.com/case-studies): Real-world client outcomes across fintech, e-commerce, and enterprise security.
+- [Insights & Blog](https://roblocksec.com/blog): Research articles on zero-day defense, AI phishing, quantum security, and CTF operations.
+- [Team](https://roblocksec.com/team): Security researchers, engineers, and leadership team.
+- [Careers](https://roblocksec.com/careers): Open roles and internship opportunities at RoBlockSec.
+- [Contact Us](https://roblocksec.com/contact): Request a cybersecurity quote, book a consultation, or submit a training inquiry.
+
+## Services
+
+- [Red Teaming (VAPT)](https://roblocksec.com/services/red-teaming): Web, mobile, network, IoT, AI/ML, and blockchain security assessments.
+- [Blue Teaming & 24/7 SOC](https://roblocksec.com/services/blue-teaming): 24/7 security monitoring, threat intelligence, EDR/XDR management, and incident response retainers.
+- [GRC Services](https://roblocksec.com/services/grc-services): Governance, risk management, and regulatory compliance advisory.
+- [IRDF & Cyber Crime Investigation](https://roblocksec.com/services/irdf-cyber-crime): Digital forensics, rapid incident containment, cyber crime investigation, and malware analysis.
+- [Cybersecurity Product Development](https://roblocksec.com/services/product-development): Custom AI-driven security tools and platforms.
+- [Training & Awareness](https://roblocksec.com/services/training): Hands-on cybersecurity training and certification programs.
+
+## Legal & Policies
+
+- [Privacy Policy](https://roblocksec.com/privacy): How RoBlockSec collects, uses, and protects personal data.
+- [Terms & Conditions](https://roblocksec.com/terms): Terms governing use of RoBlockSec services and website.
+- [Refund Policy](https://roblocksec.com/refund-policy): Refund and cancellation terms for services and training.
+
+## Contact Details
+
+- Email: info@roblocksec.com
+- Phone: +91 93470 12418
+- Headquarters: 103, Image Hospitals Ln, Pratap Nagar, Ameerpet, Yella Reddy Guda, Hyderabad, Telangana 500073, India
+- Regional Hub: eSales Technologies, 2, 1st and 2nd Floor, 19th Cross St, Avvai Nagar, Lawspet, Puducherry 605008, India

@@ -16,6 +16,7 @@ const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const RefundPolicyPage = lazy(() => import('./pages/RefundPolicyPage'));
 const ProductsPage = lazy(() => import('./pages/ProductsPage'));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 // Main Service Pages
 const RedTeamingPage = lazy(() => import('./pages/services/RedTeamingPage'));
@@ -102,6 +103,9 @@ const App: React.FC = () => {
           <Route path="/services/grc-services/governance" element={<GovernancePage />} />
           <Route path="/services/grc-services/risk-management" element={<RiskManagementPage />} />
           <Route path="/services/grc-services/compliance" element={<CompliancePage />} />
+
+          {/* Fallback 404 Route */}
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </Suspense>
     </MainLayout>
