@@ -110,8 +110,7 @@ export const DEMO_TEAM = [
     { name: 'Tulasi Krishnakumar', role: 'Security Lead', image: 'tulasi.png', specialization: 'Offensive Security & Red Teaming', category: 'vanguard' },
     { name: 'Roshini Selvaraj', role: 'Operational Manager', image: '', specialization: 'Cyber Operations & GRC', category: 'vanguard' },
     { name: 'Saketh Shetty', role: 'Cyber Sales', image: 'saketh.jpg', specialization: 'Client Strategy & Solutions', category: 'vanguard' },
-    { name: 'Arul Kumar J', role: 'Cyber Security Product Developer', image: 'arul.png', specialization: 'Secure Software & R&D', category: 'vanguard' },
-    { name: 'Jagan Bhasker', role: 'Cyber Security Intern', image: 'jagan.png', specialization: 'Vulnerability Assessment & Penetration Testing', category: 'intern' }
+    { name: 'Arul Kumar J', role: 'Cyber Security Product Developer', image: 'arul.png', specialization: 'Secure Software & R&D', category: 'vanguard' }
 ];
 
 export const DEMO_BLOG_POSTS = [

@@ -1,1 +1,0 @@
-import{ad as n,r as t,M as u,ae as c}from"./index-CP8ubabQ.js";function f(e){const o=n(()=>c(e)),{isStatic:s}=t.useContext(u);if(s){const[,a]=t.useState(e);t.useEffect(()=>o.on("change",a),[])}return o}export{f as u};
